@@ -10,4 +10,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 
+ADD run-server.sh    /app/run-server.sh
+CMD ["/app/run-server.sh"]
+
 #  crpi-8kvyt6flnal17nk5.cn-beijing.personal.cr.aliyuncs.com/liveno/python.slim:3.12.adb
