@@ -15,7 +15,3 @@ clean:
 
 pull:
 	docker pull ${PREFIX}/${IMAGE_NAME}:${TAG}
-
-
-
-iveno/node.:
