@@ -18,7 +18,9 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
     && node -v \
     && npm -v
 
-RUN mkdir /build
+EXPOSE 8080
+RUN mkdir /build-frontend
+RUN mkdir /build-wheel
 ADD run-server.sh    /app/run-server.sh
 CMD ["/app/run-server.sh"]
 
