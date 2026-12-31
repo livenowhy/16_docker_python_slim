@@ -11,10 +11,7 @@ annotated-doc==0.0.7
 annotated-types==0.9.0
 anthropic==2.25.0
 anyio==4.17.0
-artemis @ file:///wheels/artemis-1.0-py3-none-any.whl#sha256=9b1cbfb903cabfd065bdeee9ccf0b5a8c63794e06b35a4a13f41b7
-84a0b73a6c
-artemis-client @ file:///wheels/artemis_client-0.1.0-py3-none-any.whl#sha256=423a5f478e4c590d2b1fa305d496c2e35743d1
-a05f5d6b6559b5466c952d01c7
+
 asttokens==3.0.2
 attrs==26.1.0
 blessed==1.53.0
